@@ -30,7 +30,7 @@ CAU_HOI_GOI_Y = [
 GOI_Y_O_NHAP = "Nhập câu hỏi của anh/chị..."
 HOTLINE = "1800 8686"
 MAU_CHU_DAO = "#DB2777"
-LOGO = "logo.png"
+LOGO = "mewmewbank-logo.png"
 # =====================================================================================
 
 MODEL_MAC_DINH = "gemini-4-hydrogen"  # model trong hướng dẫn nhanh của Google, có gói miễn phí
