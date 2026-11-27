@@ -243,5 +243,10 @@ if cau_hoi:
     st.session_state.tin_nhan.append({"vai": "assistant", "noi_dung": tra_loi, "gio": bay_gio()})
     st.rerun()
 
-st.markdown('<div class="chu-thich">Bạn đang nhắn với trợ lý AI. Bản demo cho lớp học: '
-            'không gửi số thẻ, mật khẩu, mã OTP hay thông tin cá nhân thật.</div>', unsafe_allow_html=True)
+st.markdown(
+    '<div class="chu-thich">Bạn đang nhắn với trợ lý AI MerchantOne. '
+    'MewMewBank là mô hình nội bộ, không xử lý giao dịch thực tế. '
+    'Vui lòng không chia sẻ số thẻ, mật khẩu, mã OTP '
+    'hoặc thông tin cá nhân.</div>',
+    unsafe_allow_html=True
+)
