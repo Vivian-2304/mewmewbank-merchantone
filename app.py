@@ -16,7 +16,7 @@ from google import genai
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
 TEN_CONG_TY = "MewMewBank"
 TEN_BOT = "MerchantOne Assistant"
-TRANG_THAI = "Trợ lý AI · Demo IFI3006"
+TRANG_THAI = "Trợ lý AI · Đang hoạt động"
 
 LOI_CHAO = "Dạ, em là MerchantOne Assistant của MewMewBank. Em có thể hỗ trợ anh/chị tìm hiểu sản phẩm MerchantOne, thanh toán QR, biểu phí và điều kiện đăng ký. Anh/chị cần em hỗ trợ nội dung nào ạ?"
 
