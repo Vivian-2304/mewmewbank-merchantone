@@ -14,19 +14,23 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
-TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+TEN_CONG_TY = "MewMewBank"
+TEN_BOT = "MerchantOne Assistant"
+TRANG_THAI = "Trợ lý AI · Demo IFI3006"
+
+LOI_CHAO = "Dạ, em là MerchantOne Assistant của MewMewBank. Em có thể hỗ trợ anh/chị tìm hiểu sản phẩm MerchantOne, thanh toán QR, biểu phí và điều kiện đăng ký. Anh/chị cần em hỗ trợ nội dung nào ạ?"
+
 CAU_HOI_GOI_Y = [
-    "Mình có bao lâu để trả hàng?",
-    "Phí giao hàng bao nhiêu?",
-    "Đổi size có mất phí không?",
+    "MerchantOne là gì?",
+    "Điều kiện miễn phí quản lý?",
+    "Đăng ký cần những giấy tờ gì?",
+    "Làm thế nào để kích hoạt MerchantOne?"
 ]
-GOI_Y_O_NHAP = "Nhắn tin"
-HOTLINE = "1900 0000"
-MAU_CHU_DAO = "#0F6E5C"  # màu thương hiệu, mã hex; chữ trên bóng chat tự đổi trắng/đen cho dễ đọc
-LOGO = "logo.png"  # tệp ảnh vuông cùng thư mục; nếu không có, ảnh đại diện là chữ cái đầu của công ty
+
+GOI_Y_O_NHAP = "Nhập câu hỏi của anh/chị..."
+HOTLINE = "1800 8686"
+MAU_CHU_DAO = "#DB2777"
+LOGO = "logo.png"
 # =====================================================================================
 
 MODEL_MAC_DINH = "gemini-4-hydrogen"  # model trong hướng dẫn nhanh của Google, có gói miễn phí
